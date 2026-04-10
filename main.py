@@ -1,4 +1,14 @@
 import tkinter as tk
+
+"""
+Project: DucTicTacToeV1
+Author: DUCNGUYEN-creator
+Copyright: 2026 © DUCNGUYEN-creator
+"""
+
+__author__ = "DUCNGUYEN"
+__copyright__ = "2026 © DUCNGUYEN - creator"
+
 from tkinter import messagebox
 
 # --- HẰNG SỐ MÀU SẮC ---
