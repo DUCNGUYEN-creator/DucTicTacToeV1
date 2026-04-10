@@ -7,7 +7,7 @@ Copyright: 2026 © DUCNGUYEN-creator
 """
 
 __author__ = "DUCNGUYEN"
-__copyright__ = "2026 © DUCNGUYEN - creator"
+__copyright__ = "2026 © DUCNGUYEN-creator"
 
 from tkinter import messagebox
 
